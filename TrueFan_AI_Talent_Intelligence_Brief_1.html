@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales & GTM Hiring at TrueFan AI : Talent Intelligence Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#111215;
+  --panel:#1A1B1F;
+  --panel2:#1F2024;
+  --paper:#EFEBE2;
+  --paper-dim:#B9B4A7;
+  --muted:#87837A;
+  --gold:#C99A3D;
+  --gold-dim:rgba(201,154,61,0.14);
+  --gold-line:rgba(201,154,61,0.4);
+  --border:rgba(239,235,226,0.1);
+  --border-strong:rgba(239,235,226,0.18);
+  --good:#7FA582;
+}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--ink);
+  color:var(--paper);
+  line-height:1.65;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+
+.wrap{max-width:880px;margin:0 auto;padding:0 36px}
+hr.rule{border:none;border-top:1px solid var(--border);margin:0}
+
+/* MASTHEAD */
+.masthead{padding:52px 36px 40px;max-width:880px;margin:0 auto}
+.brief-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:'Spectral',serif;font-weight:500;font-size:36px;line-height:1.2;color:var(--paper);max-width:680px;margin-bottom:14px;letter-spacing:-0.01em}
+.masthead-sub{font-size:14.5px;color:var(--paper-dim);max-width:600px;line-height:1.7;margin-bottom:28px}
+.mh-meta{display:flex;flex-wrap:wrap;gap:0;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted);border-top:1px solid var(--border);padding-top:16px}
+.mh-meta div{padding:0 18px 0 0;margin-right:18px;border-right:1px solid var(--border)}
+.mh-meta div:last-child{border-right:none}
+.mh-meta b{color:var(--paper-dim);font-weight:500}
+
+/* STAT STRIP */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:0}
+.stat-cell{background:var(--ink);padding:20px 18px}
+.stat-num{font-family:'Spectral',serif;font-size:24px;color:var(--gold);line-height:1}
+.stat-label{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.4}
+
+/* SECTION */
+.section{padding:48px 36px;max-width:880px;margin:0 auto}
+.section.tight{padding-top:0}
+.sec-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);margin-bottom:6px}
+.sec-title{font-family:'Spectral',serif;font-weight:500;font-size:23px;color:var(--paper);margin-bottom:16px;line-height:1.3}
+.sec-title em{font-style:italic;color:var(--gold)}
+p.body-text{font-size:14.5px;color:var(--paper-dim);line-height:1.8;max-width:680px;margin-bottom:14px}
+p.body-text b{color:var(--paper);font-weight:600}
+p.body-text:last-child{margin-bottom:0}
+
+/* EXEC SUMMARY */
+.exec{background:var(--panel);border:1px solid var(--border);border-left:2.5px solid var(--gold);border-radius:0 8px 8px 0;padding:26px 28px}
+.exec p{font-size:15.5px;color:var(--paper);line-height:1.85}
+.exec b{color:var(--gold);font-weight:600}
+
+/* FACT GRID */
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.fact{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:16px 18px}
+.fact-k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.fact-v{font-size:13.5px;color:var(--paper);line-height:1.6}
+
+/* COMPETITOR TABLE */
+.comp-table{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px}
+.comp-table th{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.05em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 14px;border-bottom:1px solid var(--border-strong);font-weight:500}
+.comp-table td{padding:14px 14px;border-bottom:1px solid var(--border);color:var(--paper-dim);vertical-align:top;line-height:1.6}
+.comp-table td.name{color:var(--paper);font-weight:600;font-size:13.5px;white-space:nowrap}
+.comp-table tr.self td{background:var(--gold-dim)}
+.comp-table tr.self td.name{color:var(--gold)}
+
+/* LANGUAGE CLOUD */
+.lang-note{font-size:13px;color:var(--muted);margin:20px 0 12px}
+.lang-cloud{display:flex;flex-wrap:wrap;gap:7px}
+.lang-chip{font-family:'JetBrains Mono',monospace;font-size:11px;padding:5px 11px;border-radius:20px;border:1px solid var(--border-strong);color:var(--paper-dim)}
+.lang-chip.hot{border-color:var(--gold-line);color:var(--gold);background:var(--gold-dim)}
+
+/* TENSION CALLOUT */
+.tension{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:22px}
+.tension-cell{background:var(--panel);padding:20px 22px}
+.tension-head{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:10px}
+.tension-cell.at-home .tension-head{color:var(--good)}
+.tension-cell.abroad .tension-head{color:var(--gold)}
+.tension-cell p{font-size:13px;color:var(--paper-dim);line-height:1.7}
+
+/* APPROACH LIST */
+.approach{display:flex;flex-direction:column;gap:0;margin-top:8px}
+.ap-row{display:flex;gap:20px;padding:18px 0;border-top:1px solid var(--border)}
+.ap-row:last-child{padding-bottom:0}
+.ap-num{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold);width:26px;flex-shrink:0;padding-top:2px}
+.ap-title{font-size:14.5px;font-weight:600;color:var(--paper);margin-bottom:5px}
+.ap-note{font-size:13.5px;color:var(--paper-dim);line-height:1.7}
+
+/* PROOF STRIP */
+.proof-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.proof-cell{border:1px solid var(--border);border-radius:8px;padding:16px}
+.proof-num{font-family:'Spectral',serif;font-size:22px;color:var(--gold);line-height:1}
+.proof-label{font-size:11.5px;color:var(--muted);margin-top:7px;line-height:1.5}
+
+/* 30 DAYS */
+.day-row{display:flex;border-top:1px solid var(--border);padding:16px 0}
+.day-row:last-child{border-bottom:1px solid var(--border)}
+.day-badge{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);width:110px;flex-shrink:0;padding-top:2px}
+.day-title{font-size:14px;font-weight:600;color:var(--paper);margin-bottom:4px}
+.day-body{font-size:13px;color:var(--paper-dim);line-height:1.65}
+
+/* BRIDGE */
+.bridge{background:var(--panel);border:1px solid var(--border);border-left:2.5px solid var(--gold);border-radius:0 8px 8px 0;padding:24px 26px}
+.bridge p{font-size:14.5px;color:var(--paper-dim);line-height:1.8}
+.bridge strong{color:var(--paper);font-weight:600}
+
+/* SOURCES */
+.sources{font-size:11px;color:var(--muted);line-height:1.9}
+.sources span{display:block}
+
+/* FOOTER */
+.footer{padding:36px 36px 52px;max-width:880px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--border)}
+.footer-name{font-family:'Spectral',serif;font-size:15px;color:var(--paper)}
+.footer-links{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)}
+.footer-links a{color:var(--gold);text-decoration:none}
+
+@media (max-width:720px){
+  .masthead,.section,.footer{padding-left:20px;padding-right:20px}
+  h1{font-size:26px}
+  .masthead-sub{font-size:14px}
+  .mh-meta{flex-direction:column;gap:8px}
+  .mh-meta div{border-right:none;margin-right:0;padding-right:0}
+  .stat-strip{grid-template-columns:repeat(2,1fr)}
+  .fact-grid,.tension,.proof-strip{grid-template-columns:1fr}
+  .exec{padding:20px}
+  .exec p{font-size:14.5px}
+  .sec-title{font-size:20px}
+
+  /* stacked responsive table */
+  .comp-table{border:none}
+  .comp-table thead,.comp-table tr.head-row{display:none}
+  .comp-table, .comp-table tbody, .comp-table tr, .comp-table td{display:block;width:100%}
+  .comp-table tr{border:1px solid var(--border);border-radius:8px;padding:4px 0;margin-bottom:10px;background:var(--panel)}
+  .comp-table tr.self{background:var(--gold-dim)}
+  .comp-table td{border-bottom:none;padding:8px 14px 8px 42%;position:relative;min-height:20px}
+  .comp-table td:before{content:attr(data-label);position:absolute;left:14px;top:8px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;color:var(--muted);width:36%}
+  .comp-table td.name{padding-top:12px;font-size:14px}
+  .comp-table td.name:before{content:""}
+
+  .lang-cloud{gap:6px}
+  .lang-chip{font-size:10px;padding:4px 9px}
+
+  .day-row{flex-direction:column;gap:4px}
+  .day-badge{width:auto}
+
+  .footer{flex-direction:column;align-items:flex-start}
+}
+
+@media (max-width:420px){
+  h1{font-size:22px}
+  .brief-tag{font-size:10px}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .stat-num{font-size:20px}
+  .sec-title{font-size:18px}
+  .proof-num,.stat-num{font-size:20px}
+}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="brief-tag">Talent Intelligence Brief · Prepared for TrueFan AI</div>
+  <h1>The hiring engine behind TrueFan's expansion beyond India</h1>
+  <p class="masthead-sub">Independent research on TrueFan's market position, competitive set, and what the SMB/Enterprise Sales hiring mandate actually needs to solve, followed by how I'd run it.</p>
+  <div class="mh-meta">
+    <div><b>Prepared by</b> M. Sai Simha Reddy</div>
+    <div><b>Role</b> Talent Acquisition, Sales &amp; GTM</div>
+    <div><b>Date</b> August 2026</div>
+  </div>
+</div>
+
+<div class="stat-strip">
+  <div class="stat-cell"><div class="stat-num">$10M</div><div class="stat-label">Series A closed June 2026</div></div>
+  <div class="stat-cell"><div class="stat-num">100+</div><div class="stat-label">Enterprise clients on the platform</div></div>
+  <div class="stat-cell"><div class="stat-num">175+</div><div class="stat-label">Languages the product renders in</div></div>
+  <div class="stat-cell"><div class="stat-num">11X</div><div class="stat-label">Revenue growth in 20 months</div></div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">01</div>
+  <div class="sec-title">Executive summary</div>
+  <div class="exec">
+    <p>TrueFan closed a <b>$10M Series A</b> in June 2026 and is putting it toward international expansion into Southeast Asia, the Middle East and the US. That moves the company into a global AI video generation market worth roughly <b>$847M in 2026, headed toward $3.35B by 2034</b>, where it will compete directly with <b>Synthesia and HeyGen</b>, both better funded and better known outside India than TrueFan is today. The product is not the open question: TrueFan already renders 20M+ videos a year for 100+ enterprise clients. <b>The open question is whether the SMB and Enterprise sales team can be built fast enough, and well enough, to convert that funding into market share before the window narrows.</b> That is what this hire is actually solving for.</p>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">02</div>
+  <div class="sec-title">What TrueFan has built</div>
+  <p class="body-text">Founded in 2020 by Devender Bindal, Nimish Goel and Nevaid Aggarwal, TrueFan turns a single five-minute recording into thousands of personalized, multilingual videos, rendering in under 30 seconds per video and scaling to as many as 500,000 videos a minute at peak throughput. Output has grown from 5M to <b>20M+ videos a year</b> within the past twelve months, with a target of 50M this year. The client base spans BFSI, healthcare, consumer and media, including HDFC Bank, Bajaj Finance, Cipla, Zomato, Adani Wilmar and Danube Properties. The platform is SOC 2 Type II and ISO 27001 certified, built to serve regulated enterprise buyers, and was named Gen AI/ML Disruptor of the Year at AWS Conclave 2025.</p>
+  <div class="fact-grid">
+    <div class="fact"><div class="fact-k">Funding</div><div class="fact-v">$10M Series A, June 2026, led by Baring Private Equity Partners India and Z3 Partners, with IAN Alpha Fund and 3Lines Venture Capital participating. ~$21M raised total since 2020.</div></div>
+    <div class="fact"><div class="fact-k">Financials</div><div class="fact-v">Revenue grew 11X over 20 months, from &#8377;7.4 Cr (FY24) to &#8377;17.1 Cr (FY25). Burn reported at roughly 10% of revenue.</div></div>
+    <div class="fact"><div class="fact-k">Team</div><div class="fact-v">Roughly 116&ndash;124 employees today. Ankita Singh leads People as Chief People Officer, building the HR function alongside the founders.</div></div>
+    <div class="fact"><div class="fact-k">Positioning</div><div class="fact-v">India-first: Indic lip-sync accuracy, WhatsApp-native distribution, INR/GST billing, and localized infrastructure that renders faster on Indian networks than global tools.</div></div>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">03</div>
+  <div class="sec-title">The market, and who else is in it</div>
+  <p class="body-text">The global AI video generation market is estimated at <b>$847M in 2026</b>, projected to reach <b>$3.35B by 2034</b> at an 18.8% CAGR (Fortune Business Insights). The broader synthetic media category, text, voice and video combined, is closer to <b>$9.5B in 2026</b>, headed toward $35B by 2033 (Persistence Market Research), with Asia-Pacific among the fastest-growing regions. Every serious player in the avatar-video segment is chasing the same enterprise budgets TrueFan is now chasing internationally.</p>
+  <table class="comp-table">
+    <tr class="head-row"><th>Company</th><th>What they're known for</th><th>Where they're strong</th></tr>
+    <tr><td class="name" data-label="Company">Synthesia</td><td data-label="Known for">The enterprise L&amp;D and corporate training standard. No free tier.</td><td data-label="Strong in">Deep penetration in Fortune 100 training and compliance content.</td></tr>
+    <tr><td class="name" data-label="Company">HeyGen</td><td data-label="Known for">Marketing and sales-facing avatar video, 1,100+ stock avatars.</td><td data-label="Strong in">Fast Company Most Innovative Companies 2026; strong creator and SMB traction.</td></tr>
+    <tr><td class="name" data-label="Company">D-ID</td><td data-label="Known for">Real-time, streaming AI avatars for live interaction.</td><td data-label="Strong in">Conversational and support use cases over static video.</td></tr>
+    <tr><td class="name" data-label="Company">Colossyan</td><td data-label="Known for">Training and education-focused avatar video with interactive quizzes.</td><td data-label="Strong in">L&amp;D teams needing scenario-based content.</td></tr>
+    <tr><td class="name" data-label="Company">Runway</td><td data-label="Known for">Generative video for creative and advertising work, not avatar-first.</td><td data-label="Strong in">Filmmakers, agencies, high-end ad creative.</td></tr>
+    <tr class="self"><td class="name" data-label="Company">TrueFan AI</td><td data-label="Known for">Enterprise personalization at scale, India-first, WhatsApp-native.</td><td data-label="Strong in">Indic lip-sync, INR billing, 100+ enterprise clients across BFSI, pharma, consumer.</td></tr>
+  </table>
+  <div class="lang-note">TrueFan's core mechanic is one recording becoming output across 175+ languages. The Series A bets that the same logic, one hiring engine becoming multiple markets, has to work for sales headcount too.</div>
+  <div class="lang-cloud">
+    <span class="lang-chip hot">IN · proven</span>
+    <span class="lang-chip">SEA · new</span>
+    <span class="lang-chip">Middle East · new</span>
+    <span class="lang-chip">US · new</span>
+    <span class="lang-chip">EN</span><span class="lang-chip">HI</span><span class="lang-chip">TA</span><span class="lang-chip">TE</span><span class="lang-chip">BN</span><span class="lang-chip">MR</span><span class="lang-chip">ID</span><span class="lang-chip">AR</span><span class="lang-chip">TH</span><span class="lang-chip">+165 more</span>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">04</div>
+  <div class="sec-title">Why this hire matters <em>now</em>, not eventually</div>
+  <p class="body-text">The advantages that win in India do not automatically travel abroad.</p>
+  <div class="tension">
+    <div class="tension-cell at-home">
+      <div class="tension-head">Proven, at home</div>
+      <p>Indic lip-sync accuracy, WhatsApp-first distribution, INR/GST billing and localized infrastructure. This is why 100+ Indian enterprises already buy TrueFan over global tools.</p>
+    </div>
+    <div class="tension-cell abroad">
+      <div class="tension-head">Unproven, abroad</div>
+      <p>In Southeast Asia, the Middle East and the US, Synthesia and HeyGen already own category mindshare, larger avatar and language libraries, and existing enterprise relationships.</p>
+    </div>
+  </div>
+  <p class="body-text" style="margin-top:20px">That leaves execution speed as the deciding variable. Sales hiring is not a backfill task here, it is the mechanism through which funding actually turns into market share before better-capitalized competitors close the gap. A recruiter who can scale SMB and Enterprise sales headcount in months, without dropping the bar on SaaS sales quality, is a strategic lever right now.</p>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">05</div>
+  <div class="sec-title">How I'd run this</div>
+  <p class="body-text">Grounded in what I've actually run at this scale: 250+ hires closed across two consecutive quarters, 100+ concurrent open requisitions, and bulk regional sales hiring across four language markets at once.</p>
+  <div class="approach">
+    <div class="ap-row">
+      <div class="ap-num">01</div>
+      <div>
+        <div class="ap-title">Intake before sourcing starts</div>
+        <div class="ap-note">Sit with Sales leadership before the req goes live. Define what "strong SaaS sales talent" means in numbers, separately for SMB and Enterprise: quota history, deal size comfort, sales motion, tenure signals. Archetype first, JD second.</div>
+      </div>
+    </div>
+    <div class="ap-row">
+      <div class="ap-num">02</div>
+      <div>
+        <div class="ap-title">Sourcing built for concurrent volume</div>
+        <div class="ap-note">Direct outreach and LinkedIn hunting sequenced across multiple open reqs at once, not one at a time. I've managed 100+ concurrent requisitions annually without letting any single mandate go quiet.</div>
+      </div>
+    </div>
+    <div class="ap-row">
+      <div class="ap-num">03</div>
+      <div>
+        <div class="ap-title">Screening tuned for sales signal, not resume years</div>
+        <div class="ap-note">Structured calls evaluating quota attainment, sales motion fit and communication. I built and deployed 4 Custom GPTs in production that cut manual screening effort by 90%, so time goes to conversations that actually decide the hire.</div>
+      </div>
+    </div>
+    <div class="ap-row">
+      <div class="ap-num">04</div>
+      <div>
+        <div class="ap-title">A stakeholder cadence Sales leaders don't have to chase</div>
+        <div class="ap-note">Weekly pipeline visibility, not monthly check-ins. I've run this across four hiring stakeholders in parallel while closing bulk regional sales hiring across four language markets simultaneously.</div>
+      </div>
+    </div>
+    <div class="ap-row">
+      <div class="ap-num">05</div>
+      <div>
+        <div class="ap-title">Offer to join, engineered, not hoped for</div>
+        <div class="ap-note">Structured 1-week, 2-week and 30-day post-offer engagement, with the hiring manager as the relationship owner. This is what sustains a 90%+ offer-to-join rate, not luck on any one candidate.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">06</div>
+  <div class="sec-title">Relevant proof</div>
+  <div class="proof-strip">
+    <div class="proof-cell"><div class="proof-num">250+</div><div class="proof-label">Hires closed across two consecutive quarters</div></div>
+    <div class="proof-cell"><div class="proof-num">100+</div><div class="proof-label">Concurrent open requisitions managed at once</div></div>
+    <div class="proof-cell"><div class="proof-num">20&ndash;25</div><div class="proof-label">Regional Sales Manager hires closed in a parallel lateral pipeline</div></div>
+    <div class="proof-cell"><div class="proof-num">90%+</div><div class="proof-label">Offer-to-join rate sustained through structured engagement</div></div>
+    <div class="proof-cell"><div class="proof-num">90%</div><div class="proof-label">Manual screening effort cut via tools built and deployed in production</div></div>
+    <div class="proof-cell"><div class="proof-num">4</div><div class="proof-label">Hiring stakeholders managed in parallel per cycle</div></div>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">07</div>
+  <div class="sec-title">First 30 days</div>
+  <div class="day-row">
+    <div class="day-badge">Days 1&ndash;10</div>
+    <div><div class="day-title">Listen</div><div class="day-body">Sit with Sales leadership. Understand what's working in the current SMB and Enterprise funnels today, and exactly where time-to-fill stalls. No proposals yet.</div></div>
+  </div>
+  <div class="day-row">
+    <div class="day-badge">Days 11&ndash;20</div>
+    <div><div class="day-title">Map</div><div class="day-body">Audit the pipeline end to end. Find where conversion drops between sourced, screened and offered. Build the problem statement in data before proposing anything.</div></div>
+  </div>
+  <div class="day-row">
+    <div class="day-badge">Days 21&ndash;30</div>
+    <div><div class="day-title">Propose one thing</div><div class="day-body">Not a ten-point plan. One specific fix with a measurable outcome, then earn the next sprint before planning the next quarter.</div></div>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sec-num">08</div>
+  <div class="sec-title">One thing worth naming directly</div>
+  <div class="bridge">
+    <p>I joined my current company as one of its earliest Talent Acquisition hires, when it was a team of roughly 50 people. I built and led the recruiting function through its growth to 2,600+, including the bulk sales hiring engine across four regional markets, running 100+ concurrent requisitions a year. <strong>TrueFan is at a similar inflection point right now: freshly funded, moving into markets it hasn't proven itself in yet, needing sales headcount to scale in months, not quarters.</strong> I've built this exact engine once already. I want to build it again from the inside.</p>
+  </div>
+</div>
+
+<hr class="rule">
+
+<div class="section">
+  <div class="sources">
+    <span><b style="color:var(--paper-dim)">Sources:</b> TrueFan AI Series A coverage (Entrepreneur India, Business Standard, YourStory, Inc42, June 2026) &middot; Fortune Business Insights, AI Video Generator Market Report 2026 &middot; Persistence Market Research, Synthetic Media Market 2026&ndash;2033 &middot; Tracxn and PitchBook company profiles &middot; truefan.ai</span>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-name">M. Sai Simha Reddy</div>
+  <div class="footer-links">
+    <a href="https://linkedin.com/in/m-sai-simha-reddy" target="_blank">linkedin.com/in/m-sai-simha-reddy</a> &nbsp;&middot;&nbsp; simhareddy8563@gmail.com &nbsp;&middot;&nbsp; +91-9164475747
+  </div>
+</div>
+
+</body>
+</html>
